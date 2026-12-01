@@ -11,7 +11,7 @@ Full Laravel application styled to match the Herbal Sips Figma design (`#f8f7f3`
    php artisan storage:link
    php artisan serve
    ```
-3. Admin login: `admin@herbalsips.test` / `password` (change this in production).
+3. Admin 
 4. Run automated tests:
    ```sh
    php artisan test
