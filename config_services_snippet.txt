@@ -1,0 +1,7 @@
+Add inside the returned array of config/services.php:
+
+    'esewa' => [
+        'url'    => env('ESEWA_URL', 'https://rc-epay.esewa.com.np/api/epay/main/v2/form'),
+        'code'   => env('ESEWA_CODE', 'EPAYTEST'),
+        'secret' => env('ESEWA_SECRET', '8gBm/:&EnhH.1/q'),
+    ],

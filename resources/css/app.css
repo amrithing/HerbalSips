@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-ivory: #f8f7f3;
+    --color-sage: #e9ece7;
+    --color-sage-pill: #dde5db;
+    --color-sage-tint: #cdd5cc;
+    --color-sage-border: #d6dbd4;
+    --color-sage-input: #bec7be;
+    --color-forest: #36513f;
+    --color-forest-dark: #2a4031;
+    --color-ink: #1d241f;
+    --color-muted: #687169;
+    --color-subtle: #8d958e;
+
+    --shadow-wishlist: 0px 8px 28px 0px rgba(36, 49, 39, 0.08);
+}
