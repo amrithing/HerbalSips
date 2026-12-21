@@ -94,6 +94,26 @@ class HerbalSipsTest extends TestCase
         $this->assertEquals(28, $product->fresh()->stock);
     }
 
+    public function test_esewa_checkout_renders_auto_redirect_and_manual_fallback(): void
+    {
+        $this->seed();
+        $user = User::factory()->create();
+        $product = Product::where('name', 'Moon Garden')->firstOrFail();
+
+        $this->actingAs($user)->post('/cart/add/'.$product->id, ['quantity' => 1]);
+
+        $this->actingAs($user)
+            ->post('/checkout', [
+                'phone' => '9800000000',
+                'address' => 'Lalitpur, Nepal',
+                'payment_method' => 'esewa',
+            ])
+            ->assertOk()
+            ->assertSee('action="https://rc-epay.esewa.com.np/api/epay/main/v2/form"', false)
+            ->assertSee('Continue to eSewa')
+            ->assertSee("document.getElementById('esewa-redirect-form').submit();", false);
+    }
+
     public function test_admin_routes_require_admin_and_render_for_admin(): void
     {
         $this->seed();
