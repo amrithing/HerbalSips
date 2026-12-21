@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#e1e5d7"/>
+  <path d="M0 620c200-80 420-90 800 10v170H0z" fill="#cad2bc"/>
+  <ellipse cx="400" cy="675" rx="220" ry="40" fill="#b5bea5"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#faf8eb" stroke="#92a06f" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#a5ae80"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#4e5d3d">TULSI LEAF TEA</text>
+    <text x="0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#707c62">HERBAL TEA</text>
+    <path d="M0 160c0-100-8-150 0-210M0 95c-60-25-85-68-95-112M0 125c62-20 92-58 108-102" fill="none" stroke="#71835e" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

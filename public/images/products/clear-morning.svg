@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#dfe8df"/>
+  <circle cx="160" cy="150" r="96" fill="#f2f5eb"/>
+  <path d="M0 620c180-70 380-80 800 10v170H0z" fill="#c8d6c8"/>
+  <ellipse cx="400" cy="675" rx="220" ry="40" fill="#b4c3b1"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#fafaf3" stroke="#91a58e" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#9daf96"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#36513f">CLEAR MORNING</text>
+    <text x="0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#707c6d">HERBAL TEA</text>
+    <path d="M-90 140c35-75 86-112 180-150M-45 140c10-70 48-124 118-158M15 140c-5-60 22-106 88-132" fill="none" stroke="#71866c" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

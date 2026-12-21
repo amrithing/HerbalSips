@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#eee3d9"/>
+  <circle cx="650" cy="150" r="100" fill="#f7ece3"/>
+  <ellipse cx="400" cy="675" rx="220" ry="40" fill="#d1bfae"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#fff8f1" stroke="#ad7f79" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#c5958c"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#70484a">HIBISCUS PETALS</text>
+    <text x="0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#876d68">HERBAL TEA</text>
+    <g fill="#b95f66" stroke="#994b55" stroke-width="4">
+      <ellipse cx="-38" cy="118" rx="52" ry="30" transform="rotate(20)"/>
+      <ellipse cx="45" cy="122" rx="52" ry="30" transform="rotate(-20)"/>
+      <circle cx="5" cy="118" r="20" fill="#8f3f49"/>
+    </g>
+  </g>
+</svg>

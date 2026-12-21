@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#e7e7e1"/>
+  <circle cx="620" cy="170" r="72" fill="#f7f4df"/>
+  <path d="M130 610c130-130 410-130 540 0v190H130z" fill="#d6dccf"/>
+  <ellipse cx="400" cy="670" rx="230" ry="42" fill="#c5cdbf"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#f7f5ed" stroke="#aebba7" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#bcc8b4"/>
+    <rect x="-190" y="-138" width="380" height="18" fill="#cfd6c8"/>
+    <text x="0" y="-20" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="#36513f">MOON GARDEN</text>
+    <text x="0" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#707c6d">HERBAL TEA</text>
+    <circle cx="0" cy="108" r="52" fill="none" stroke="#91a18a" stroke-width="4"/>
+    <path d="M0 150c-5-52 10-84 32-112M0 150c-24-36-46-55-78-67M0 150c18-26 40-44 67-54" fill="none" stroke="#788d74" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

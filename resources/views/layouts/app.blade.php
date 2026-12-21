@@ -33,12 +33,12 @@
     @endphp
 
     <header class="bg-sage border-b border-sage-border/50">
-        <div class="max-w-[1440px] mx-auto px-6 lg:px-[80px] h-[92px] lg:h-[133px] flex items-center justify-between gap-6">
+        <div class="max-w-360 mx-auto px-6 lg:px-20 h-23 lg:h-33.25 flex items-center justify-between gap-6">
             <a href="/" class="shrink-0 flex items-center" aria-label="Herbal Sips Home">
-                <img src="{{ asset('images/herbalsips-logo.png') }}" alt="Herbal Sips" class="h-[40px] lg:h-[48px] w-auto object-contain">
+                <img src="{{ asset('images/herbalsips-logo.png') }}" alt="Herbal Sips" class="h-10 lg:h-12 w-auto object-contain">
             </a>
 
-            <nav class="hidden md:flex items-center gap-[34px] text-[16px] text-ink">
+            <nav class="hidden md:flex items-center gap-8.5 text-[16px] text-ink">
                 <a href="/products" class="hover:text-forest transition-colors {{ request()->is('products*') ? 'font-medium text-forest' : '' }}">Shop</a>
                 <a href="/#categories" class="hover:text-forest transition-colors">Tea Collection</a>
                 <a href="/about" class="hover:text-forest transition-colors {{ request()->is('about') ? 'font-medium text-forest' : '' }}">About</a>
@@ -50,7 +50,7 @@
                 @endauth
             </nav>
 
-            <div class="flex items-center gap-4 lg:gap-[20px]">
+            <div class="flex items-center gap-4 lg:gap-5">
                 <button type="button" onclick="document.getElementById('header-search-bar').classList.toggle('hidden')" class="p-1.5 text-ink hover:opacity-75 transition-opacity" aria-label="Toggle search">
                     <img src="{{ asset('images/icons/search.svg') }}" width="20" height="20" alt="Search" class="block">
                 </button>
@@ -60,7 +60,7 @@
                         <a href="/profile" class="text-[16px] text-ink hover:text-forest transition-colors inline-flex items-center gap-1.5 py-2">
                             <span>{{ Str::words(auth()->user()->name, 1, '') }}</span>
                         </a>
-                        <div class="hidden group-hover:block absolute right-0 top-full w-44 bg-white border border-sage-border rounded-[4px] shadow-wishlist py-1.5 z-50 text-[14px]">
+                        <div class="hidden group-hover:block absolute right-0 top-full w-44 bg-white border border-sage-border rounded-sm shadow-wishlist py-1.5 z-50 text-[14px]">
                             <a href="/profile" class="block px-4 py-2 text-ink hover:bg-ivory">Profile &amp; Orders</a>
                             <a href="/wishlist" class="block px-4 py-2 text-ink hover:bg-ivory">Wishlist</a>
                             @if(auth()->user()->is_admin)
@@ -76,7 +76,7 @@
                     <a href="/login" class="text-[16px] text-ink hover:text-forest transition-colors">Account</a>
                 @endauth
 
-                <a href="/cart" class="bg-sage-pill hover:bg-[#ced9cb] transition-colors text-ink text-[16px] px-[16px] py-[11px] rounded-[4px] inline-flex items-center gap-[6px] whitespace-nowrap">
+                <a href="/cart" class="bg-sage-pill hover:bg-[#ced9cb] transition-colors text-ink text-[16px] px-4 py-2.75 rounded-sm inline-flex items-center gap-1.5 whitespace-nowrap">
                     <span>Cart</span>
                     <span>({{ $cartCount }})</span>
                 </a>
@@ -84,25 +84,25 @@
         </div>
 
         <div id="header-search-bar" class="hidden border-t border-sage-border bg-ivory">
-            <form action="/products" method="GET" class="max-w-[1440px] mx-auto px-6 lg:px-[80px] py-4 flex items-center gap-3">
-                <div class="flex-1 flex items-center gap-2.5 bg-white border border-sage-input rounded-[4px] h-[48px] px-4">
+            <form action="/products" method="GET" class="max-w-360 mx-auto px-6 lg:px-20 py-4 flex items-center gap-3">
+                <div class="flex-1 flex items-center gap-2.5 bg-white border border-sage-input rounded-sm h-12 px-4">
                     <img src="{{ asset('images/icons/search-muted.svg') }}" width="18" height="18" alt="" class="shrink-0">
                     <input type="text" name="q" value="{{ request('q') }}" placeholder="Search teas or ingredients..." class="w-full text-[14px] text-ink placeholder:text-subtle focus:outline-none">
                 </div>
-                <button type="submit" class="h-[48px] px-6 bg-forest hover:bg-forest-dark text-white text-[14px] rounded-[4px] transition-colors">Search</button>
+                <button type="submit" class="h-12 px-6 bg-forest hover:bg-forest-dark text-white text-[14px] rounded-sm transition-colors">Search</button>
             </form>
         </div>
     </header>
 
     @if(session('ok') || $errors->any())
-        <div class="max-w-[1440px] w-full mx-auto px-6 lg:px-[80px] pt-6">
+        <div class="max-w-360 w-full mx-auto px-6 lg:px-20 pt-6">
             @if(session('ok'))
-                <div class="bg-sage border border-sage-input text-ink text-[14px] px-4 py-3 rounded-[4px]">
+                <div class="bg-sage border border-sage-input text-ink text-[14px] px-4 py-3 rounded-sm">
                     {{ session('ok') }}
                 </div>
             @endif
             @if($errors->any())
-                <div class="bg-red-50 border border-red-200 text-red-800 text-[14px] px-4 py-3 rounded-[4px]">
+                <div class="bg-red-50 border border-red-200 text-red-800 text-[14px] px-4 py-3 rounded-sm">
                     {{ $errors->first() }}
                 </div>
             @endif
@@ -114,39 +114,39 @@
     </main>
 
     <footer class="bg-sage mt-16 border-t border-sage-border/60">
-        <div class="max-w-[1440px] mx-auto px-6 lg:px-[80px] pt-[64px] pb-[48px]">
-            <div class="flex flex-col lg:flex-row justify-between gap-12 lg:gap-[90px]">
-                <div class="w-full lg:w-[410px] shrink-0 flex flex-col gap-[14px]">
+        <div class="max-w-360 mx-auto px-6 lg:px-20 pt-16 pb-12">
+            <div class="flex flex-col lg:flex-row justify-between gap-12 lg:gap-22.5">
+                <div class="w-full lg:w-102.5 shrink-0 flex flex-col gap-3.5">
                     <a href="/" class="inline-block">
-                        <img src="{{ asset('images/herbalsips-logo.png') }}" alt="Herbal Sips" class="h-[45px] w-auto object-contain">
+                        <img src="{{ asset('images/herbalsips-logo.png') }}" alt="Herbal Sips" class="h-11.25 w-auto object-contain">
                     </a>
                     <p class="text-[18px] text-ink font-normal leading-normal">A little calm for your inbox.</p>
                     <p class="text-[13px] text-muted leading-[1.55]">New blends, brewing guides, and occasional offers. No clutter.</p>
-                    <form method="POST" action="/newsletter" class="flex h-[50px] border border-sage-input rounded-[4px] overflow-hidden bg-white mt-1">
+                    <form method="POST" action="/newsletter" class="flex h-12.5 border border-sage-input rounded-sm overflow-hidden bg-white mt-1">
                         @csrf
-                        <input type="email" name="email" required placeholder="Email address" class="flex-1 px-[14px] text-[13px] text-ink placeholder:text-subtle focus:outline-none bg-white">
-                        <button type="submit" class="bg-forest hover:bg-forest-dark transition-colors text-white text-[13px] px-[20px] shrink-0">
+                        <input type="email" name="email" required placeholder="Email address" class="flex-1 px-3.5 text-[13px] text-ink placeholder:text-subtle focus:outline-none bg-white">
+                        <button type="submit" class="bg-forest hover:bg-forest-dark transition-colors text-white text-[13px] px-5 shrink-0">
                             Subscribe
                         </button>
                     </form>
                 </div>
 
                 <div class="flex-1 grid grid-cols-2 sm:grid-cols-3 gap-8 lg:gap-12 text-[13px]">
-                    <div class="flex flex-col gap-[11px]">
+                    <div class="flex flex-col gap-2.75">
                         <h3 class="font-bold text-ink">Shop</h3>
                         <a href="/products" class="text-muted hover:text-ink transition-colors">All teas</a>
                         <a href="/products?sort=newest" class="text-muted hover:text-ink transition-colors">New arrivals</a>
                         <a href="/products?sort=featured" class="text-muted hover:text-ink transition-colors">Best sellers</a>
                         <a href="/products?benefit=Daily+Wellness" class="text-muted hover:text-ink transition-colors">Gift sets</a>
                     </div>
-                    <div class="flex flex-col gap-[11px]">
+                    <div class="flex flex-col gap-2.75">
                         <h3 class="font-bold text-ink">Help</h3>
                         <a href="/about#shipping" class="text-muted hover:text-ink transition-colors">Shipping &amp; returns</a>
                         <a href="/about#faq" class="text-muted hover:text-ink transition-colors">FAQ</a>
                         <a href="/contact" class="text-muted hover:text-ink transition-colors">Contact</a>
                         <a href="/profile" class="text-muted hover:text-ink transition-colors">Track order</a>
                     </div>
-                    <div class="flex flex-col gap-[11px]">
+                    <div class="flex flex-col gap-2.75">
                         <h3 class="font-bold text-ink">About</h3>
                         <a href="/about" class="text-muted hover:text-ink transition-colors">Our story</a>
                         <a href="/about#ingredients" class="text-muted hover:text-ink transition-colors">Ingredients</a>
@@ -156,11 +156,11 @@
                 </div>
             </div>
 
-            <div class="h-px bg-sage-input my-[46px]"></div>
+            <div class="h-px bg-sage-input my-11.5"></div>
 
             <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-[11px] text-muted">
                 <p>© {{ date('Y') }} Herbal Sips. All rights reserved.</p>
-                <div class="flex items-center gap-[22px]">
+                <div class="flex items-center gap-5.5">
                     <a href="/about#privacy" class="hover:text-ink transition-colors">Privacy</a>
                     <a href="/about#terms" class="hover:text-ink transition-colors">Terms</a>
                     <span>Instagram · Pinterest</span>

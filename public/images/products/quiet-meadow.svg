@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#dde5dc"/>
+  <path d="M0 590c210-100 470-90 800 20v190H0z" fill="#c7d2c2"/>
+  <ellipse cx="400" cy="675" rx="220" ry="40" fill="#b5c2b1"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#f8f8ef" stroke="#92a58d" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#aab9a1"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#36513f">QUIET MEADOW</text>
+    <text x="0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#707c6d">HERBAL TEA</text>
+    <g fill="#e8c8b6" stroke="#9aa890" stroke-width="4">
+      <circle cx="-70" cy="118" r="34"/><circle cx="0" cy="145" r="38"/><circle cx="72" cy="112" r="31"/>
+    </g>
+  </g>
+</svg>

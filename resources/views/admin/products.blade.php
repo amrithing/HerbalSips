@@ -3,14 +3,14 @@
 @section('title', 'Admin Products — Herbal Sips')
 
 @section('content')
-    <section class="max-w-[1440px] mx-auto px-6 lg:px-[80px] py-[44px]">
+    <section class="max-w-360 mx-auto px-6 lg:px-20 py-11">
         <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
             <h1 class="text-[32px] font-normal text-ink">Products</h1>
-            <a href="/admin/products/create" class="bg-forest hover:bg-forest-dark text-white px-5 py-2.5 rounded-[4px] text-[13px] font-medium transition-colors">+ Add Product</a>
+            <a href="/admin/products/create" class="bg-forest hover:bg-forest-dark text-white px-5 py-2.5 rounded-sm text-[13px] font-medium transition-colors">+ Add Product</a>
         </div>
         @include('admin.nav')
 
-        <div class="bg-white border border-sage-border rounded-[4px] overflow-x-auto">
+        <div class="bg-white border border-sage-border rounded-sm overflow-x-auto">
             <table class="w-full text-[14px]">
                 <tr class="text-left border-b border-sage-border bg-sage/40 text-[11px] uppercase tracking-[0.7px] text-muted">
                     <th class="p-4">Name</th>

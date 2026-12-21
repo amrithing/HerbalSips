@@ -2,7 +2,6 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class Product extends Model
@@ -28,7 +27,15 @@ class Product extends Model
 
     public function imageUrl(): string
     {
-        return $this->image ? asset('storage/'.$this->image) : '';
+        if (! $this->image) {
+            return '';
+        }
+
+        if (str_starts_with($this->image, 'images/')) {
+            return asset($this->image);
+        }
+
+        return asset('storage/'.$this->image);
     }
 
     public function cardTone(): string

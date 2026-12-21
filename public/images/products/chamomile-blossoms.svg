@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#ebe7d8"/>
+  <circle cx="150" cy="160" r="100" fill="#f6f1d5"/>
+  <ellipse cx="400" cy="675" rx="220" ry="40" fill="#cec8ab"/>
+  <g transform="translate(400 410)">
+    <rect x="-190" y="-210" width="380" height="420" rx="24" fill="#fffaf0" stroke="#aaa57e" stroke-width="10"/>
+    <rect x="-190" y="-210" width="380" height="72" rx="20" fill="#bbb58b"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#665f40">CHAMOMILE BLOSSOMS</text>
+    <text x="0" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" letter-spacing="5" fill="#777457">HERBAL TEA</text>
+    <g transform="translate(0 118)">
+      <g fill="#f2e8ad" stroke="#d7ca82" stroke-width="4">
+        <ellipse rx="18" ry="58"/><ellipse rx="18" ry="58" transform="rotate(45)"/>
+        <ellipse rx="18" ry="58" transform="rotate(90)"/><ellipse rx="18" ry="58" transform="rotate(135)"/>
+      </g>
+      <circle r="28" fill="#d2a94d"/>
+    </g>
+  </g>
+</svg>

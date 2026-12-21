@@ -12,7 +12,11 @@ class ShopController extends Controller
     {
         return view('home', [
             'featured' => Product::with('category')->orderByDesc('is_new')->orderBy('id')->take(8)->get(),
-            'categories' => Category::take(4)->get(),
+            'categories' => Category::with(['products' => fn ($query) => $query
+                ->whereNotNull('image')
+                ->orderBy('id')])
+                ->take(4)
+                ->get(),
             'wishlistedIds' => $this->wishlistedIds(),
         ]);
     }

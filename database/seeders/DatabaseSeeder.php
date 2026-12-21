@@ -35,6 +35,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 30,
                 'is_new' => true,
                 'card_tone' => '#e7e7e1',
+                'image' => 'images/products/moon-garden.svg',
                 'description' => 'A soft floral blend for settling into slower evenings.',
             ],
             [
@@ -46,6 +47,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 28,
                 'is_new' => true,
                 'card_tone' => '#e2e9e2',
+                'image' => 'images/products/clear-morning.svg',
                 'description' => 'A crisp, bright infusion for a clear and steady start.',
             ],
             [
@@ -57,6 +59,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 24,
                 'is_new' => true,
                 'card_tone' => '#ece8da',
+                'image' => 'images/products/golden-hour.svg',
                 'description' => 'A warming golden cup with a gently spiced finish.',
             ],
             [
@@ -68,6 +71,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 18,
                 'is_new' => true,
                 'card_tone' => '#e2e7dd',
+                'image' => 'images/products/quiet-meadow.svg',
                 'description' => 'A mellow green blend for quiet pauses throughout the day.',
             ],
             [
@@ -79,6 +83,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 32,
                 'is_new' => false,
                 'card_tone' => '#e2e9e2',
+                'image' => 'images/products/himalayan-green-leaf.svg',
                 'description' => 'Hand-picked single-origin leaves with a clean, grassy lift.',
             ],
             [
@@ -90,6 +95,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 22,
                 'is_new' => false,
                 'card_tone' => '#ece8da',
+                'image' => 'images/products/hibiscus-petals.svg',
                 'description' => 'Tart ruby petals steeped hot or chilled for bright hydration.',
             ],
             [
@@ -101,6 +107,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 26,
                 'is_new' => false,
                 'card_tone' => '#e2e7dd',
+                'image' => 'images/products/tulsi-leaf-tea.svg',
                 'description' => 'Aromatic sacred basil leaves balanced for daily grounding.',
             ],
             [
@@ -112,6 +119,7 @@ class DatabaseSeeder extends Seeder
                 'stock' => 20,
                 'is_new' => false,
                 'card_tone' => '#e7e7e1',
+                'image' => 'images/products/chamomile-blossoms.svg',
                 'description' => 'Whole sun-dried blossoms with honeyed warmth before bed.',
             ],
         ];

@@ -15,5 +15,8 @@ class ExampleTest extends TestCase
         $response = $this->get('/');
 
         $response->assertStatus(200);
+        $response->assertSee('images/products/moon-garden.svg', false);
+        $response->assertSee('alt="Sleep &amp; Unwind collection"', false);
+        $response->assertSee('Herbal Sips', false);
     }
 }
